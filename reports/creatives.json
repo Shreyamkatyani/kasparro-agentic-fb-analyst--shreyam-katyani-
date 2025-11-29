@@ -1,0 +1,25 @@
+{
+  "recommendations": [
+    {
+      "target_audience": "Broad Audience - Image/Carousel",
+      "hook": "Upgrade Your Comfort Zone: Introducing [Brand] Premium Basics",
+      "message": "Experience ultimate comfort and support with our range of premium basics. From athletic briefs to everyday sports bras, discover the perfect fit for your active lifestyle. High-quality materials, designed for all-day wear.",
+      "cta": "Shop Now & Feel the Difference",
+      "reasoning": "Addresses the low Broad Audience ROAS and the underperformance of video. Leverages the success of 'Comfort' messaging from top creatives, and suggests Image/Carousel format which performed better than video. Aims to attract new customers with broad appeal and a focus on the key benefit: comfort and quality."
+    },
+    {
+      "target_audience": "Retargeting - Users who viewed product pages but didn't purchase",
+      "hook": "Still Thinking About It? That Comfort Is Waiting...",
+      "message": "We noticed you checking out our comfortable [Product Category]! Don't miss out on experiencing the ultimate in comfort and quality. Our customers rave about the all-day support and feel-good fit. Claim your exclusive discount now!",
+      "cta": "Complete Your Purchase & Save!",
+      "reasoning": "Addresses the decreased Retargeting ROAS. Reinforces the 'Comfort' message from successful creatives, targets users already showing interest, and adds urgency with a limited-time discount to encourage conversion. Leverages existing product views to personalize the message."
+    },
+    {
+      "target_audience": "Lookalike Audience - Focusing on Carousel ads",
+      "hook": "Beyond Basics: Discover the [Brand] Difference",
+      "message": "Looking for premium basics that deliver on both comfort and performance? Our innovative designs and high-quality materials will redefine your everyday experience. Swipe to explore our top-rated athletic briefs, supportive sports bras, and more!",
+      "cta": "Explore the Collection",
+      "reasoning": "Targets the Lookalike audience with a focus on Carousel ads, given its higher ROAS compared to video. Highlights the key benefits of comfort and quality, while emphasizing the 'premium' aspect to differentiate from competitors. Uses a swipe-through carousel to showcase different product categories (athletic briefs, sports bras, etc.), appealing to a wider range of potential customers."
+    }
+  ]
+}

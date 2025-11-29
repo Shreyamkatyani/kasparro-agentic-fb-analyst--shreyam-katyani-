@@ -1,0 +1,22 @@
+[
+  {
+    "hypothesis": "ROAS dropped because of decreased ROAS in Broad audience targeting.",
+    "evidence": "Broad audience targeting has the lowest ROAS (7.99) compared to Lookalike (9.78) and Retargeting (14.43). A shift in budget towards Broad audiences, or a decrease in Broad audience performance, would negatively impact overall ROAS.",
+    "confidence": 0.8
+  },
+  {
+    "hypothesis": "ROAS dropped because Video creatives underperformed compared to other creative types.",
+    "evidence": "Video creatives have the lowest ROAS (8.85) compared to Carousel (9.84), Image (10.12), and UGC (10.15). If video spend increased or video performance degraded further, this would negatively impact overall ROAS.",
+    "confidence": 0.7
+  },
+  {
+    "hypothesis": "ROAS dropped because Retargeting audience ROAS decreased.",
+    "evidence": "Retargeting audience had the highest ROAS of 14.43. Any decrease in its ROAS will impact the overall ROAS signficantly.",
+    "confidence": 0.6
+  },
+  {
+    "hypothesis": "ROAS dropped because of a decrease in CTR combined with an increase in CPC across all campaigns.",
+    "evidence": "While the provided data only shows ROAS and CTR by creative type and ROAS by audience type, the analysis plan suggests analyzing CPC. If CTR decreased, it would lead to lower traffic quality, and with an increase in CPC (not shown here but from plan), it would decrease profitability, resulting in a drop in ROAS.",
+    "confidence": 0.6
+  }
+]

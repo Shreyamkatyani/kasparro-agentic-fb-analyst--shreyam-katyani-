@@ -1,0 +1,27 @@
+[
+  {
+    "insight": "Retargeting 30 Days audience is performing exceptionally well.",
+    "evidence": "The 'Retargeting 30 Days' audience has a ROAS of 5.0, the highest among all audiences, while only accounting for 3.2% of total spend.",
+    "recommended_action": "Increase spend on the 'Retargeting 30 Days' audience. Explore expanding the retargeting window or creating similar retargeting audiences."
+  },
+  {
+    "insight": "Women 25-34 High Intent and Women 35-50 Luxury audiences are generating strong revenue and ROAS.",
+    "evidence": "The 'Women 25-34 High Intent' and 'Women 35-50 Luxury' audiences have ROAS of 2.76 and 1.97 respectively, and generate a significant portion of overall revenue.",
+    "recommended_action": "Maintain or slightly increase spend on these audiences. Analyze the creative and messaging that resonates with these audiences to optimize further. Consider layering in additional interests/behaviors to further refine targeting."
+  },
+  {
+    "insight": "Men 25-45 Gift Shoppers audience is underperforming.",
+    "evidence": "The 'Men 25-45 Gift Shoppers' audience has a low ROAS of 0.8.",
+    "recommended_action": "Reduce spend on the 'Men 25-45 Gift Shoppers' audience. Test new creative or messaging, or consider pausing this audience altogether if performance doesn't improve."
+  },
+  {
+    "insight": "Static creatives are outperforming other formats.",
+    "evidence": "Static creatives have a significantly higher CTR (3.20) and ROAS (2.87) compared to Carousel and Video creatives.",
+    "recommended_action": "Prioritize the creation and testing of more static creatives. Analyze what elements of the successful static creatives are driving performance and apply those learnings to other creative formats."
+  },
+  {
+    "insight": "Video creatives have the lowest ROAS of the creative types.",
+    "evidence": "Video creatives have a ROAS of 0.58, which is significantly lower than static creatives' ROAS of 2.87.",
+    "recommended_action": "Analyze video creative for messaging and target audience fit. Reduce spend on video if performance does not improve."
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "static_creatives": [
+    {
+      "audience": "Retargeting 30 Days",
+      "hook": "Still thinking about it?",
+      "copy": "That [Product Name] you were eyeing is waiting for you. Don't miss out on [Benefit, e.g., free shipping, limited-time offer].",
+      "cta": "Shop Now"
+    },
+    {
+      "audience": "Retargeting 30 Days",
+      "hook": "Did you forget something?",
+      "copy": "Complete your order and get [Specific Discount or Offer] on your favorite [Product Category].",
+      "cta": "Claim Your Discount"
+    },
+    {
+      "audience": "Women 25-34 High Intent",
+      "hook": "Elevate Your Style",
+      "copy": "Discover the latest trends and timeless classics. Find the perfect [Product Category] to express your unique style. Shop new arrivals now.",
+      "cta": "Explore New Arrivals"
+    },
+    {
+      "audience": "Women 25-34 High Intent",
+      "hook": "The [Product Category] you've been searching for.",
+      "copy": "Curated collection of [Product Category] perfect for every occasion. Shop now and find your signature style.",
+      "cta": "Find Your Perfect Fit"
+    },
+    {
+      "audience": "Women 35-50 Luxury",
+      "hook": "Indulge in Timeless Elegance",
+      "copy": "Experience the epitome of luxury with our exquisite [Product Category]. Crafted with the finest materials and designed for lasting beauty.",
+      "cta": "Discover Luxury"
+    },
+    {
+      "audience": "Women 35-50 Luxury",
+      "hook": "Invest in Yourself",
+      "copy": "Elevate your everyday with our premium [Product Category]. Timeless designs and exceptional quality you'll love for years to come.",
+      "cta": "Shop the Collection"
+    }
+  ],
+  "video_creatives": [
+    {
+      "audience": "Women 25-34 High Intent",
+      "hook": "As seen on [Influencer Name]!",
+      "copy": "Get the look! Our [Product Category] as seen on [Influencer Name]. Shop now for limited time savings",
+      "cta": "Shop Now"
+    },
+    {
+      "audience": "Women 35-50 Luxury",
+      "hook": "Unbox Luxury",
+      "copy": "A Quick look at the process of creating our timeless [Product Category]. Designed to last for years to come.",
+      "cta": "Learn More"
+    }
+  ]
+}
